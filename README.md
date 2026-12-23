@@ -510,4 +510,13 @@ sed -i 's/"manifest_version": 2.0/"manifest_version": 1.0/' /usr/share/zabbix/mo
 
 ## 许可证
 
-所有模块遵循Zabbix的许可证条款。详情请见 [Zabbix许可证](https://www.zabbix.com/license)。
+Copyright (c) 2025-2026 火星小刘（[X-Mars](https://github.com/X-Mars)）及各相应贡献者。
+
+在现有 Zabbix 许可声明基础上，本集合中有权按此授权的原创模块代码默认采用 [GNU AGPL-3.0](LICENSE)，与 [Zabbix 7.0 及后续版本的许可证](https://www.zabbix.com/license) 保持一致。允许免费使用（含商业使用）、修改和分发；须按照适用许可证保留版权及许可声明，并履行相应的源代码提供义务。
+
+以下组件保留独立的许可与版权，不因根目录许可证而重新授权：
+
+- `zabbix_clonehosts/`：维持原模块声明的 [GPL-2.0](zabbix_clonehosts/LICENSE)，不改为 AGPL。
+- `zabbix_rebrand_logo/`：基于 [Keberneth 的 Branding 模块](https://github.com/Keberneth/Zabbix-Modules/tree/main/Branding) 修改；上游许可和再授权权限尚未确认，本目录不纳入根目录的 AGPL 授权范围。
+- `zabbix_lldp/assets/d3.min.js`：D3 v7.9.0，Copyright 2010-2023 Mike Bostock，适用其 [原始许可](zabbix_lldp/assets/d3.LICENSE)。
+- 其他第三方代码、贡献、图片及商标遵循其各自原有版权和许可；保留原署名及许可声明。

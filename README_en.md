@@ -510,4 +510,13 @@ Issue reports and suggestions are welcome. Submit reports in the directory for t
 
 ## License
 
-All modules follow the Zabbix license terms. [Zabbix License](https://www.zabbix.com/license)
+Copyright (c) 2025-2026 X-Mars ([火星小刘](https://github.com/X-Mars)) and respective contributors.
+
+Consistent with the existing Zabbix licensing notice, original module code that can be licensed on these terms is provided by default under the [GNU AGPL-3.0](LICENSE), in line with the [license of Zabbix 7.0 and later](https://www.zabbix.com/license). Use (including commercial use), modification and distribution are permitted, subject to preserving the applicable copyright and license notices and fulfilling the applicable source-code obligations.
+
+The following components retain their separate licensing and copyright; the root license does not relicense them:
+
+- `zabbix_clonehosts/`: retains its existing [GPL-2.0](zabbix_clonehosts/LICENSE) license, not AGPL.
+- `zabbix_rebrand_logo/`: adapted from [Keberneth's Branding module](https://github.com/Keberneth/Zabbix-Modules/tree/main/Branding). Upstream licensing and relicensing permission have not been confirmed; this directory is outside the scope of the root AGPL grant.
+- `zabbix_lldp/assets/d3.min.js`: D3 v7.9.0, Copyright 2010-2023 Mike Bostock, under its [original license](zabbix_lldp/assets/d3.LICENSE).
+- Other third-party code, contributions, images and trademarks remain subject to their respective original rights and licenses; retain their attribution and license notices.
